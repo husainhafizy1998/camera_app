@@ -1,0 +1,7 @@
+rank,file,overall,sharpness,contrast,color,exposure,noise,overexposed%,underexposed%,camera_make,camera_model,iso,fnumber,exposure_time
+1,budget_android.jpg,80.4,100.0,40.2,76.5,100.0,96.8,0.0,0.0,Unknown,Unknown,N/A,N/A,N/A
+2,pixel_7.jpg,79.4,81.9,43.0,100.0,100.0,96.6,0.0,0.0,Unknown,Unknown,N/A,N/A,N/A
+3,samsung_s23.jpg,65.4,40.8,44.4,100.0,100.0,96.4,0.0,0.0,Unknown,Unknown,N/A,N/A,N/A
+4,iphone_14_pro.jpg,62.4,30.0,47.8,100.0,100.0,96.2,0.0,0.0,Unknown,Unknown,N/A,N/A,N/A
+5,mirrorless_sony.jpg,59.4,17.6,53.1,100.0,100.0,95.8,0.0,0.0,Unknown,Unknown,N/A,N/A,N/A
+6,dslr_canon.jpg,59.3,18.9,50.9,100.0,100.0,95.9,0.0,0.0,Unknown,Unknown,N/A,N/A,N/A
